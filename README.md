@@ -6,7 +6,7 @@
 <!-- TYPING ANIMATION -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Data+Science+%26+Machine+Learning+Enthusiast;AI+%26+LLM+Application+Developer;Full-Stack+Web+Developer;Turning+Data+and+Code+into+Impact" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Informatics+Engineering+Student+%40+UNAMA;Data+Science+%26+Machine+Learning+Enthusiast;AI+%26+LLM+Application+Developer;Full-Stack+Web+Developer" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,29 +21,6 @@
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=Frhannnnn&style=flat-square&color=00E5FF&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
-</p>
-
-<!-- ABOUT ME -->
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Muhamad Farhan"
-        self.location = "Jambi, Indonesia"
-        self.university = "Universitas Dinamika Bangsa"
-        self.major = "Informatics Engineering"
-        self.roles = [
-            "Data Science & Machine Learning Enthusiast",
-            "AI & LLM Developer",
-            "Full-Stack Web Developer"
-        ]
-        self.current_focus = "Building data-driven and intelligent web applications"
-
-    def say_hi(self):
-        print("Thanks for visiting! Feel free to explore my repositories.")
-```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
